@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Employee Registration Form </title>
+</head>
+<body>
+
+	<form action = "registration" method ="post">
+	
+		Employee Name :
+		<input type = "text" name = "name">
+		<br><br> 
+		
+		Employee Gender :
+		<input type="radio" name="gender" value="Male"> Male
+		<input type="radio" name="gender" value="Female"> Female
+		<br><br>
+	
+		Employee Department :
+		<select name="dept" required>
+            <option selected >Select Department</option>
+            <option value="IT">IT</option>
+            <option value="HR">HR</option>
+            <option value="Tester">Tester</option>
+            <option value="Analyst">Analyst</option>
+        </select>
+       	<br><br> 
+	
+		Employee Email :
+		<input type = "email" name = "email">
+		<br><br> 
+	
+		<input type = "submit" Value = "Register">
+		<input type = "reset" value = "Clear">
+	</form>
+	
+	<a href = "registration">View Registered Employees</a>
+</body>
+</html>
